@@ -1,20 +1,20 @@
 {
-  "name": "trml2pdf",
-  "package": "trml2pdf",
-  "version": "1.0.0",
-  "title": "مكتبة trml2pdf — مكتبة trml2pdf للغة APL للغة APL",
-  "description": "مكتبة trml2pdf للغة APL. كلمات عربية للغة APL تلف حزمة trml2pdf.",
-  "entry": "trml2pdf_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "trml2pdf"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "trml2pdf"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-trml2pdf"
+ "name": "trml2pdf",
+ "package": "trml2pdf",
+ "version": "1.0.0",
+ "title": "مكتبة trml2pdf للغة APL",
+ "description": "مكتبة trml2pdf للغة APL. كلمات عربية للغة APL تلف حزمة trml2pdf.",
+ "entry": "trml2pdf_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "trml2pdf"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "trml2pdf"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-trml2pdf"
 }
